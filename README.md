@@ -1,5 +1,10 @@
 # HomebrewJS
 
+# ${\color{#C00000} \textsf{\textbf{DEPRECIATED}}}$
+
+#### ${\color{#C00000} \textsf{\textbf{This repo is considered depreciated -- use HomebrewCloud instead.}}}$
+
+
 ## Keywords:	Raspberry Pi, RPi, NodeJS, webserver, open source.
 
 ## A Flexible User Configurable NodeJS Web Server
